@@ -1,6 +1,6 @@
 **Free online resources**
 
-[https://books.apple.com/gb/author/apple-education/id939801385](Apple Education section on Apple's Book Store (all free))
+[https://books.apple.com/gb/author/apple-education/id939801385](Apple Education section on Apple's Book Store) - all free!
 [https://developer.apple.com/swift/](Apple Developer Swift site)
 [https://swift.org/](Swift Language homepage)
 
