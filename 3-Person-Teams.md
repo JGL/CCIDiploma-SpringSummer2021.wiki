@@ -2,7 +2,6 @@
 Mac: Alex Goodall
 Mac: Misha Notley
 PC: Catherine Chambers
-Mac: Hanyi Hao
 
 2)
 Mac (or PC): Anya Cato
@@ -93,3 +92,7 @@ Mac: Niall Ashley
 Mac: Asharifa Clayton
 Mac: Constance Leterre
 Mac: Angelika Valdimirova
+
+20)
+Mac: Hanyi Hao
+Mac: Molly Ellison
