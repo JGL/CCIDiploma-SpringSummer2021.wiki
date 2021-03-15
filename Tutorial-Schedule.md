@@ -10,7 +10,7 @@ Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https
 2. 1030-1050: Sara Dos Santos Correia
 3. 1100-1120: Alex Goodall
 4. 1130-1150: Lingyu Guo
-5. 1400-1420: Caitlyn Higgs
+5. 1400-1420: Ran Tai (was Caitlyn Higgs but can't attend)
 6. 1430-1450: Josef Murmann
 7. 1500-1520: Sophie Nadel
 8. 1530-1550: Gabrielle Ngoo
