@@ -4,17 +4,6 @@ Tutorials take place every Tuesday in two sessions:
 
 Each tutorial is conducted on the [UAL Creative Computing Institute Slack](https://ual-cci.slack.com) and will be 20 minutes long. Please find a detailed schedule below:
 
-## Teaching Week 4 - Tuesday 16th March 2021 (week 11 of 52)
-
-1. 1000-1020: Tilly Cullen 
-2. 1030-1050: Sara Dos Santos Correia
-3. 1100-1120: Alex Goodall
-4. 1130-1150: Lingyu Guo
-5. 1400-1420: Caitlyn Higgs
-6. 1430-1450: Josef Murmann
-7. 1500-1520: Sophie Nadel
-8. 1530-1550: Gabrielle Ngoo
-
 ## Teaching Week N/A  - Tuesday 4th May 2021 (week 18 of 52)
 
 1. 1200-1220: Ava Nizamis
